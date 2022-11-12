@@ -10,5 +10,5 @@ Microsoft Defender SmartScreen 阻止了无法识别的应用启动。运行此�
 ### 解决方法
 1. 找到运行的exe文件，右键 -> 属性。
 2. 勾选“解除锁定”，如下图所示：
-![输入图片说明](https://odysseusyuan.gitee.io/lky_officetools/Q&A/windows_defender_stop_running/img/fileinfo_attribute_unlocked-flag.png "在这里输入图片标题")
+![](https://odysseusyuan.gitee.io/lky_officetools/Q&A/windows_defender_stop_running/img/fileinfo_attribute_unlocked-flag.png "在这里输入图片标题")
 3. 点击“确定”按钮后，重新运行exe，即可解除上述报警。
